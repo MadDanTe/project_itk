@@ -13,7 +13,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == '__main__':
-    port = int(os.getenv('PORT', 8080))
+    port = int(os.getenv('PORT', 8000))
     server = HTTPServer(('', port), Handler)
     print(f'Server started on port {port}')
     server.serve_forever()
